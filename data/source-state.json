@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-28T04:00:16.349Z",
+  "generated_at": "2026-12-05T04:00:17.064Z",
   "source_repo": "1c7/chinese-independent-developer",
   "source_branch": "master",
-  "source_sha": "292aaeb19f70316e10f71fd2f751342cb566a209",
+  "source_sha": "7c2229e5da5ba347c7b0ffd5722eedfd463c5d84",
   "source_files": [
     "README.md"
   ],
